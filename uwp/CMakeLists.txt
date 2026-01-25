@@ -10,7 +10,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 # Fetch shared UWP deps
 FetchContent_Declare(UwpLibs
     GIT_REPOSITORY https://github.com/worleydl/uwp-dep.git
-    GIT_TAG 16df2122f9faa2df946bd4791c73e6af9b104c36
+    GIT_TAG ac41fe921ac028a742a493a9890528a92099b79c
 )
 FetchContent_MakeAvailable(UwpLibs)
 
