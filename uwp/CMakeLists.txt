@@ -25,6 +25,9 @@ add_executable(${PROJECT_NAME} WIN32
 	main.cpp
 )
 
+# Needed to prevent folding issues in mods that cause conflicts
+target_link_options(${PROJECT_NAME} PRIVATE /OPT:NOICF)
+
 set(BinDeps
 	${CMAKE_CURRENT_BINARY_DIR}/_deps/uwplibs-src/x64/bin/dxil.dll
 	${CMAKE_CURRENT_BINARY_DIR}/_deps/uwplibs-src/x64/bin/dxcompiler.dll
