@@ -15,7 +15,7 @@ FetchContent_Declare(UwpLibs
 FetchContent_MakeAvailable(UwpLibs)
 
 # Define project
-project(banjo-uwp LANGUAGES CXX)
+project(harvest-uwp LANGUAGES CXX)
 set_directory_properties(PROPERTIES VS_STARTUP_PROJECT ${PROJECT_NAME})
 
 # Config for main recomp build
@@ -89,7 +89,7 @@ target_include_directories(${PROJECT_NAME} PRIVATE
 )
 
 set(BinLibs
-	${CMAKE_CURRENT_BINARY_DIR}/_deps/uwplibs-src/x64/lib/freetype.lib
+    ${CMAKE_CURRENT_BINARY_DIR}/_deps/uwplibs-src/x64/lib/freetype.lib
 	${CMAKE_CURRENT_BINARY_DIR}/_deps/uwplibs-src/x64/lib/libuwp.lib
 	${CMAKE_CURRENT_BINARY_DIR}/_deps/uwplibs-src/x64/lib/SDL2.lib
 
@@ -121,7 +121,7 @@ set(BinLibs
 
 	${RECOMP_DIR}/../lib/rt64/src/contrib/dxc/lib/x64/dxcompiler.lib
 
-	${RECOMP_DIR}/BanjoRecompiled.lib
+    ${RECOMP_DIR}/HarvestMoon64Recompiled.lib
 
 	WindowsApp.lib
 	OneCore.lib
